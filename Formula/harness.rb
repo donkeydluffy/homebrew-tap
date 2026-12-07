@@ -5,20 +5,20 @@
 class Harness < Formula
   desc "用确定性规则约束 AI 编程流程的检查工具"
   homepage "https://github.com/donkeydluffy/harness"
-  version "0.7.1"
+  version "0.7.2"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/donkeydluffy/harness/releases/download/v0.7.1/harness_0.7.1_darwin_amd64.tar.gz"
-      sha256 "5512f4776c9b02263367824173b1abc0cd02d11c50961e266632f8adb07ebbce"
+      url "https://github.com/donkeydluffy/harness/releases/download/v0.7.2/harness_0.7.2_darwin_amd64.tar.gz"
+      sha256 "f1153b54ccac5090da32728d37b8f39b1e404aa230fdddc1688f5f7a88883651"
 
       define_method(:install) do
         bin.install "harness"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/donkeydluffy/harness/releases/download/v0.7.1/harness_0.7.1_darwin_arm64.tar.gz"
-      sha256 "b60635c87a05563c1dbead323f159fafc1af8b9bf97bb8140cf46054144c316a"
+      url "https://github.com/donkeydluffy/harness/releases/download/v0.7.2/harness_0.7.2_darwin_arm64.tar.gz"
+      sha256 "238777e6f2c07c25204e658e2e94a638e51b4f9088a2aeb09e7fa5938916e314"
 
       define_method(:install) do
         bin.install "harness"
@@ -28,15 +28,15 @@ class Harness < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/donkeydluffy/harness/releases/download/v0.7.1/harness_0.7.1_linux_amd64.tar.gz"
-      sha256 "21e5be25e4bb595fd2390fa49602b072598fd84e0055812b06466430e283de7b"
+      url "https://github.com/donkeydluffy/harness/releases/download/v0.7.2/harness_0.7.2_linux_amd64.tar.gz"
+      sha256 "004b5855150cb92ac07fd13f960d690cdc5cd90b3f7a16f07b89abd2cb8d6e4e"
       define_method(:install) do
         bin.install "harness"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/donkeydluffy/harness/releases/download/v0.7.1/harness_0.7.1_linux_arm64.tar.gz"
-      sha256 "4ff6ec72cf681589011a18ef7aa8bfbe89851f42656c4ddbc572bc2c2cc8e8ec"
+      url "https://github.com/donkeydluffy/harness/releases/download/v0.7.2/harness_0.7.2_linux_arm64.tar.gz"
+      sha256 "1919b7c177405ad408e40f31246a5d7e2cc070e4b869838c320ca07006fa31fb"
       define_method(:install) do
         bin.install "harness"
       end
